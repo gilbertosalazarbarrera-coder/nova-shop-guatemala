@@ -1,90 +1,7 @@
 {
   "products": [
     {
-      "id": "prod-10",
-      "name": "Botella Térmica Hydro Minimalist 750ml",
-      "brand": "Pure Nordic",
-      "category": "hogar",
-      "price": 175,
-      "originalPrice": 220,
-      "badge": "Eco Top",
-      "isNew": false,
-      "stock": 45,
-      "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=800&auto=format&fit=crop&q=80",
-      "description": "Acero inoxidable de grado alimenticio 18/8 con aislamiento al vacío de doble pared TempShield. Mantiene las bebidas heladas por 24 horas o calientes durante 12 horas.",
-      "features": [
-        "Libre de BPA, ftalatos y toxinas con revestimiento en polvo antideslizante",
-        "Tapón a prueba de fugas 100% hermético con asa ergonómica",
-        "Boca ancha compatible con cubos de hielo estándar",
-        "Apta para lavavajillas sin perder color ni adherencia"
-      ],
-      "colors": [
-        "#f1f5f9",
-        "#0f172a",
-        "#14b8a6",
-        "#fb7185"
-      ],
-      "sizes": [],
-      "rating": 4.8,
-      "reviewsCount": 630,
-      "visible": true
-    },
-    {
-      "id": "prod-11",
-      "name": "Smartwatch Zenith Active OLED",
-      "brand": "Krono Scandinavian",
-      "category": "relojes",
-      "price": 1190,
-      "originalPrice": 1450,
-      "badge": "GPS + ECG",
-      "isNew": true,
-      "stock": 15,
-      "image": "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=800&auto=format&fit=crop&q=80",
-      "description": "Pantalla AMOLED siempre activa de 1.43 pulgadas con brillo pico de 1000 nits. Monitoreo cardíaco 24/7, sensor de saturación SpO2, GPS multibanda y más de 120 modos deportivos.",
-      "features": [
-        "Pantalla Ultra AMOLED 466x466 píxeles con cristal templado 2.5D",
-        "Autonomía de 14 días en uso típico y recarga magnética veloz",
-        "Sensor biométrico de estrés y monitoreo del sueño",
-        "Compatible con iPhone y Android con notificaciones y control de música"
-      ],
-      "colors": [
-        "#0f172a",
-        "#e2e8f0",
-        "#15803d"
-      ],
-      "sizes": [],
-      "rating": 4.87,
-      "reviewsCount": 310,
-      "visible": true
-    },
-    {
-      "id": "prod-4c02cead-b96d-44d3-9181-b403cc728a1a",
-      "name": "Zapato de Cuero",
-      "brand": "Nike",
-      "category": "calzado",
-      "price": 300,
-      "originalPrice": 400,
-      "badge": "Oferta",
-      "isNew": false,
-      "stock": 10,
-      "image": "/imagenes/productos/pasted-image-1794524179867.png",
-      "description": "comodos con plantilla de algodon que se amoldan a tus pies",
-      "features": [
-        "Cuero de Calidad"
-      ],
-      "colors": [
-        "#201818",
-        "#9f9393"
-      ],
-      "sizes": [
-        "40"
-      ],
-      "rating": null,
-      "reviewsCount": null,
-      "visible": true
-    },
-    {
-      "id": "prod-d3989d67-0390-4375-8824-46b890910d92",
+      "id": "prod-cbb4e0e5-6f83-4259-a048-3dbbf18713ff",
       "name": "Rexet",
       "brand": "Fuxion",
       "category": "hogar",
@@ -94,7 +11,45 @@
       "isNew": false,
       "stock": 10,
       "image": "/imagenes/productos/image.jpg",
-      "description": "Bebida efervescente que aporta nutrientes conocidos por ayudar a proteger el hígado y promover su función desintoxicante de manera saludable\nSu consumo diario te ayuda a \nMantener óptimas las funciones metabólicas del hígado \nMantener el cuerpo en equilibrio limpio de toxinas \nPromover la funcionalidad depurativa desde el sistema digestivo.",
+      "description": "Bebida efervescente que aporta nutrientes conocidos por ayudar a proteger el hígado y promover su función desintoxicante de manera saludable",
+      "features": [],
+      "colors": [],
+      "sizes": [],
+      "rating": null,
+      "reviewsCount": null,
+      "visible": true
+    },
+    {
+      "id": "prod-9e365ad9-5809-4f9a-ad25-c7d1faa14d0a",
+      "name": "BERRY BALANCE",
+      "brand": "Fuxion",
+      "category": "hogar",
+      "price": 375,
+      "originalPrice": null,
+      "badge": "",
+      "isNew": false,
+      "stock": 10,
+      "image": "/imagenes/productos/image.jpg",
+      "description": "Ayuda a proteger tu sistema urinario de manera natural y más completa\nPreviene molestias del tracto urinario \nEvita retención de líquidos \nPromover el equilibrio del ph de la flora que protege el tracto urinario",
+      "features": [],
+      "colors": [],
+      "sizes": [],
+      "rating": null,
+      "reviewsCount": null,
+      "visible": true
+    },
+    {
+      "id": "prod-711fd44d-29b3-4857-afd7-986dba244215",
+      "name": "VITA XTRA T",
+      "brand": "Fuxion",
+      "category": "hogar",
+      "price": 310,
+      "originalPrice": null,
+      "badge": "",
+      "isNew": false,
+      "stock": 10,
+      "image": "/imagenes/productos/image-1.jpg",
+      "description": "Mantener alerta y de buen ánimo \nMejorar tu rendimiento físico y desempeño  diario en general \nReducir la oxidación de las células y la proliferación de radicales libres que pueden afectar tu metabolismo y tu sistema inmune",
       "features": [],
       "colors": [],
       "sizes": [],
