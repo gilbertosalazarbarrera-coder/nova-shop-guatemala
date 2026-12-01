@@ -82,6 +82,25 @@
       "rating": null,
       "reviewsCount": null,
       "visible": true
+    },
+    {
+      "id": "prod-d3989d67-0390-4375-8824-46b890910d92",
+      "name": "Rexet",
+      "brand": "Fuxion",
+      "category": "hogar",
+      "price": 310,
+      "originalPrice": null,
+      "badge": "",
+      "isNew": false,
+      "stock": 10,
+      "image": "/imagenes/productos/image.jpg",
+      "description": "Bebida efervescente que aporta nutrientes conocidos por ayudar a proteger el hígado y promover su función desintoxicante de manera saludable\nSu consumo diario te ayuda a \nMantener óptimas las funciones metabólicas del hígado \nMantener el cuerpo en equilibrio limpio de toxinas \nPromover la funcionalidad depurativa desde el sistema digestivo.",
+      "features": [],
+      "colors": [],
+      "sizes": [],
+      "rating": null,
+      "reviewsCount": null,
+      "visible": true
     }
   ]
 }
